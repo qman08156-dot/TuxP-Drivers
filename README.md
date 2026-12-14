@@ -1,3 +1,5 @@
+<p align="center"><img src="data/tuxp.png" width="160" alt="TuxP logo"></p>
+
 # TuxP Driver — XP-Pen tablets over Bluetooth (unofficial)
 
 A driver for the **XP-Pen Deco Pro (Gen 2)** tablet and its **Shortcut Remote (ACK05)** over Bluetooth,

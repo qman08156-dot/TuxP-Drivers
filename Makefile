@@ -26,6 +26,7 @@ install:
 	install -d "$(DESTDIR)$(USERUNITS)"
 	sed "s|@BINDIR@|$(BINDIR)|" packaging/xppen-bt.service.in > "$(DESTDIR)$(USERUNITS)/xppen-bt.service"
 	install -Dm644 README.md "$(DESTDIR)$(DATADIR)/doc/xppen-bt/README.md"
+	install -Dm644 data/tuxp.png "$(DESTDIR)$(DATADIR)/icons/hicolor/512x512/apps/tuxp.png"
 	install -Dm644 LICENSE "$(DESTDIR)$(DATADIR)/licenses/xppen-bt/LICENSE"
 
 uninstall:

@@ -142,7 +142,7 @@ class Session(Gio.Application):
         try:
             reply = Gio.bus_get_sync(Gio.BusType.SESSION).call_sync(
                 "org.freedesktop.Notifications", "/org/freedesktop/Notifications", "org.freedesktop.Notifications",
-                "Notify", GLib.Variant("(susssasa{sv}i)", ("TuxP Driver", replaces, "input-tablet", summary, body,
+                "Notify", GLib.Variant("(susssasa{sv}i)", ("TuxP Driver", replaces, "tuxp", summary, body,
                                                            [], hints, int(seconds * 1000) if seconds else -1)),
                 GLib.VariantType("(u)"), Gio.DBusCallFlags.NONE, 2000, None)
             return reply.unpack()[0]

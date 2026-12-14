@@ -3,6 +3,6 @@ Type=Application
 Name=TuxP Driver session
 Comment=Starts the XP-Pen driver, tray icon and popup with your desktop
 Exec=xppen-bt-session
-Icon=input-tablet
+Icon=tuxp
 NoDisplay=true
 X-GNOME-Autostart-enabled=true

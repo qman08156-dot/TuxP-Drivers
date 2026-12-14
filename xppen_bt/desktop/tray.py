@@ -69,8 +69,8 @@ class Tray:
             "Id": GLib.Variant("s", "xppen-bt"),
             "Title": GLib.Variant("s", "TuxP Driver"),
             "Status": GLib.Variant("s", "Active"),
-            "IconName": GLib.Variant("s", "input-tablet"),
-            "ToolTip": GLib.Variant("(sa(iiay)ss)", ("input-tablet", [], "TuxP Driver", self.app.summary())),
+            "IconName": GLib.Variant("s", "tuxp"),
+            "ToolTip": GLib.Variant("(sa(iiay)ss)", ("tuxp", [], "TuxP Driver", self.app.summary())),
             "ItemIsMenu": GLib.Variant("b", False),
             "Menu": GLib.Variant("o", "/MenuBar"),
         }.get(name)
