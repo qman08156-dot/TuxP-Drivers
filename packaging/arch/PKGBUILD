@@ -1,0 +1,15 @@
+# Builds from this source folder:  cd packaging/arch && makepkg -si
+pkgname=xppen-bt
+pkgver=3.0.0
+pkgrel=1
+pkgdesc='Unofficial driver for XP-Pen tablets and the Shortcut Remote over Bluetooth (key groups, wheel modes, app profiles)'
+arch=('any')
+license=('GPL-3.0-or-later')
+depends=('python' 'python-gobject' 'python-evdev' 'gtk4' 'libadwaita' 'libdbusmenu-glib')
+optdepends=('quickshell: on-screen popup instead of a notification'
+            'xorg-xprop: per-app profiles on X11 desktops')
+install=xppen-bt.install
+
+package() {
+    make -C "$startdir/../.." DESTDIR="$pkgdir" PREFIX=/usr install
+}

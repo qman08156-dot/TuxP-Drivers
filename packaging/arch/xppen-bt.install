@@ -1,0 +1,13 @@
+post_install() {
+    udevadm control --reload 2>/dev/null
+    udevadm trigger --subsystem-match=input --subsystem-match=hidraw --subsystem-match=misc 2>/dev/null
+    cat <<'MSG'
+XP-Pen driver installed. It starts with GNOME, KDE, XFCE, Cinnamon… by itself.
+On Hyprland, Sway, niri and other compositors, turn it on once with:
+    systemctl --user enable --now xppen-bt
+MSG
+}
+post_upgrade() {
+    post_install
+    echo "Restart it to use the new version:  systemctl --user restart xppen-bt  (or log out and in)"
+}

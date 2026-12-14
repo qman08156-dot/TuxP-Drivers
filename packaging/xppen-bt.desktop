@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=TuxP Driver
+GenericName=Tablet driver
+Comment=Keys, wheel modes, app profiles, pen area and pressure for XP-Pen tablets and the Shortcut Remote
+Exec=xppen-bt
+Icon=input-tablet
+Categories=Settings;HardwareSettings;
+Keywords=tablet;pen;xppen;xp-pen;remote;drawing;
+StartupWMClass=local.xppen_bt.Driver

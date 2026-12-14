@@ -1,0 +1,6 @@
+# XP-Pen driver: let the person at the computer use XP-Pen devices and create virtual input devices.
+# (Read by systemd-logind / elogind; numbered before 73-seat-late.rules, which applies "uaccess".)
+SUBSYSTEM=="input", ATTRS{id/vendor}=="28bd", TAG+="uaccess"
+SUBSYSTEM=="hidraw", KERNELS=="0005:28BD:*", TAG+="uaccess"
+SUBSYSTEM=="hidraw", ATTRS{idVendor}=="28bd", TAG+="uaccess"
+KERNEL=="uinput", SUBSYSTEM=="misc", TAG+="uaccess", OPTIONS+="static_node=uinput"
