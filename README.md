@@ -2,6 +2,8 @@
 
 # TuxP Driver — XP-Pen tablets over Bluetooth (unofficial)
 
+Copyright (C) 2026 qman08156-dot · Logo based on Tux by Larry Ewing, made with The GIMP.
+
 A driver for the **XP-Pen Deco Pro (Gen 2)** tablet and its **Shortcut Remote (ACK05)** over Bluetooth,
 working like XP-Pen's Windows app: key groups, wheel modes, a profile per app, a popup when switching,
 pen area / screen / pressure, battery levels and a tray icon. XP-Pen's own Linux driver only works over
